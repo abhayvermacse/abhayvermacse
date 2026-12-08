@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Abhay Verma 👋
 
-<!--
-**abhayvermacse/abhayvermacse** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE student  
+🌱 Always learning, always building  
+💻 I build practical web apps with JavaScript, HTML, CSS and APIs.
 
-Here are some ideas to get you started:
+## Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Movie-Recommender](https://github.com/abhayvermacse/Movie-Recommender)** — Responsive movie recommendation app using the TMDB API.
+- **[Smart Campus Assistant](https://github.com/abhayvermacse/smart-campus-assistant)** — Interactive chatbot for timetables, notices, events and placements.
+- **[UPI Shield](https://github.com/abhayvermacse/upi)** — A project focused on safer UPI payments and fraud awareness.
+
+## What I'm working on
+
+- Building and shipping useful student-focused web projects
+- Improving my JavaScript and API integration skills
+- Exploring AI-powered applications
+
+## Find me
+
+- 🌐 [GetWay Classes Notes](https://getwayclassesnotes.netlify.app/)
+- 🐙 [GitHub](https://github.com/abhayvermacse)
